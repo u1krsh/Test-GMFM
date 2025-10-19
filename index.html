@@ -3,12 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Vibration Test</title>
 </head>
 <body>
-<button onclick="navigator.vibrate([300, 150, 300])">
-  Vibrate Now
-</button>
+    <div style="text-align: center; padding: 20px; font-family: Arial, sans-serif;">
+        <h1>Vibration API Test</h1>
+        <p id="status">Check if your device supports vibration</p>
+        
+        <button id="vibrate-btn" onclick="testVibration()">
+            Vibrate Now
+        </button>
+        
+        <br><br>
+        
+        <button onclick="vibratePattern()">
+            Pattern Vibration
+        </button>
+        
+        <br><br>
+        
+        <button onclick="stopVibration()">
+            Stop Vibration
+        </button>
+    </div>
 
+    <script src="script.js"></script>
 </body>
 </html>
